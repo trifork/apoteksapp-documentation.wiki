@@ -1,0 +1,19 @@
+# Roadmap - ASP Pharmacy API
+
+For release notes see **Releases** on this repository.
+
+## v0.7
+OpenAPI description status: final
+Test environment: available
+Production environment: available
+
+## v1.0
+OpenAPI description status: final
+Test environment: 2021-05-11 (expected)
+Production environment: TBA
+
+## v1.x
+Not planned yet.
+
+## v2.x
+Not planned yet.
