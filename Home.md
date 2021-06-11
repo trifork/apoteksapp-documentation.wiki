@@ -10,7 +10,7 @@ Production environment: available
 ## v1.0
 OpenAPI description status: final\
 Test environment: available (since 2021-05-11)\
-Production environment: postponed until after external regression test
+Production environment: available (since 2021-06-04)
 
 ## v1.x
 Not planned yet.
