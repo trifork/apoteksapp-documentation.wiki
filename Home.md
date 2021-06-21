@@ -14,5 +14,5 @@ Production environment: available (since 2021-06-04)
 
 ## v1.1
 OpenAPI description status: draft\
-Test environment: TBA
+Test environment: TBA\
 Production environment: TBA
