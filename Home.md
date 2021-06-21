@@ -3,16 +3,16 @@
 For release notes see **Releases** on this repository.
 
 ## v0.7
-OpenAPI description status: final\
-Test environment: available\
-Production environment: available
+OpenAPI description status: final (since 2020-10-27)\
+Test environment: available (since 2020-10-27)\
+Production environment: available (since 2021-03-01)
 
 ## v1.0
-OpenAPI description status: final\
+OpenAPI description status: final (since 2021-04-29)\
 Test environment: available (since 2021-05-11)\
 Production environment: available (since 2021-06-04)
 
 ## v1.1
-OpenAPI description status: draft\
+OpenAPI description status: WIP (since 2021-06-18)\
 Test environment: TBA\
 Production environment: TBA
