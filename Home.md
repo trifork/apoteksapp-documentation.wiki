@@ -13,6 +13,6 @@ Test environment: available (since 2021-05-11)\
 Production environment: available (since 2021-06-04)
 
 ## v1.1
-OpenAPI description status: WIP (since 2021-06-18)\
-Test environment: TBA\
+OpenAPI description status: final (since 2021-08-12)\
+Test environment: expected 2021-09-01\
 Production environment: TBA
