@@ -21,3 +21,8 @@ Production environment: available (since 2021-09-29)
 OpenAPI description status: final (since 2021-12-08)\
 Test environment: available (since 2021-12-08)\
 Production environment: available (since 2021-12-09)
+
+## v1.3
+OpenAPI description status: final (since 2022-01-24)\
+Test environment: available (since 2022-01-25)\
+Production environment: TBA
