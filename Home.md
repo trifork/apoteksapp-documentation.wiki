@@ -29,5 +29,5 @@ Production environment: available (since 2022-02-11)
 
 ## v1.4
 OpenAPI description status: final (since 2022-09-28)\
-Test environment: TODO \
-Production environment: TODO
+Test environment: available (since 2022-11-21) \
+Production environment: available (since 2022-11-21)
